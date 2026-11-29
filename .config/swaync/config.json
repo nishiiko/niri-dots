@@ -4,7 +4,7 @@
 	"positionX": "right",
 	"positionY": "top",
 	"control-center-positionX": "right",
-	"layer": "top",
+	"layer": "overlay",
 	"control-center-layer": "overlay",
 	"layer-shell": true,
 	"layer-shell-cover-screen": false,

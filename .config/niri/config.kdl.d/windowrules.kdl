@@ -2,6 +2,7 @@ window-rule {
 	match app-id=r#"^org.vinegarhq.Sober$"#
 	match app-id=r#"^dev.eden_emu.eden$"#
 	match app-id=r#"^steam_app_\d+$"#
+	match app-id=r#"^TETR.IO$"#
 	match app-id=r#"^steam$"#
 	match app-id=r#"^osu!$"#
 	match app-id=r#".exe$"#
@@ -21,6 +22,7 @@ window-rule {
 window-rule {
 	match app-id=r#"^org.vinegarhq.Sober$"# is-focused=true
 	match app-id=r#"^steam_app_\d+$"# is-focused=true
+	match app-id=r#"^TETR.IO$"# is-focused=true
 	match app-id=r#"^osu!$"# is-focused=true
 	match app-id=r#".exe$"# is-focused=true
 
@@ -35,7 +37,6 @@ window-rule {
 	match app-id=r#"^steam_app_728880$"# is-focused=true //overcooked 2
 	match app-id=r#"^geometrydash.exe$"# is-focused=true
 	match app-id=r#"^trackmania.exe$"# is-focused=true
-	match app-id=r#"^tetrio-desktop$"# is-focused=true
 
 	variable-refresh-rate true
 	allow-tearing false
@@ -108,6 +109,7 @@ window-rule {
 
 window-rule {
 	match app-id=r#"^steam$"# title=r#"^Steam Big Picture Mode$"#
+	match app-id=r#"^tetrio-desktop$"#
 	open-fullscreen true
 }
 
