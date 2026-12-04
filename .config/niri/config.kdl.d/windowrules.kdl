@@ -1,4 +1,5 @@
 window-rule {
+	match app-id="^EpicGamesLauncher$" title=r#"^Epic Games Launcher$"#
 	match app-id=r#"^org.vinegarhq.Sober$"#
 	match app-id=r#"^dev.eden_emu.eden$"#
 	match app-id=r#"^steam_app_\d+$"#
@@ -44,6 +45,7 @@ window-rule {
 
 window-rule {
 	match is-floating=true
+	match app-id="^EpicGamesLauncher$" title=r#"^Epic Games Launcher$"#
 	exclude app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
 	background-effect {
 		xray false
@@ -115,6 +117,17 @@ window-rule {
 
 window-rule {
 	match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+	match app-id="^EpicGamesLauncher$" title=r#"^Notifications$"#
+	border {
+		off
+	}
+	background-effect {
+		blur false
+	}
+	shadow {
+		off
+	}
+	geometry-corner-radius 0
 	default-floating-position x=10 y=10 relative-to="bottom-right"
 	open-focused false
 }
