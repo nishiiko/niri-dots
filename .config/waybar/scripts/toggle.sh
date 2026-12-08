@@ -21,12 +21,12 @@ echo 'you can remove this directory, its a waybar temp file' > $lockdir/tempfile
 
 update_state
 
-if [ "$state" = "CONNECTED" ]; then
+if [[ "$state" = "CONNECTED" || "$state" = "INITIALISED" ]]; then
   ivpn disconnect
   update_state
   notify-send "VPN Toggle" "$state" -ae niri-script
 else
-  ivpn connect -p wireguard -f -cc NL
+  ivpn connect -f -cc NL
   for i in {1..100}; do
     if [ "$state" = "CONNECTED" ]; then
       break
