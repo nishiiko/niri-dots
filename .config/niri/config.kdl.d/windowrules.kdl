@@ -2,6 +2,7 @@ window-rule {
 	match app-id=r#"^zenity$"# title=r#"^ProtonFixes$"#
 	match app-id=r#"^org.vinegarhq.Sober$"#
 	match app-id=r#"^dev.eden_emu.eden$"#
+	match app-id=r#"^EpicGamesLauncher$"#
 	match app-id=r#"^steam_app_\d+$"#
 	match app-id=r#"^TETR.IO$"#
 	match app-id=r#"^heroic$"#
