@@ -62,6 +62,7 @@ window-rule {
 
 window-rule {
 	match app-id=r#"^MuseScore4$"# title=r#"^MuseScore Studio$"#
+	match app-id=r#"^UnrealEditor$"# title=r#" - Unreal Editor$"#
 	match app-id=r#"^com.github.flxzt.rnote$"#
 	match app-id=r#"^org.kde.kdenlive$"#
 	open-maximized true
@@ -137,6 +138,7 @@ window-rule {
 	match app-id=r#"^UnrealEditor$"#
 	match app-id=r#"^discord$"#
 	match app-id=r#"^cinny$"#
+
 	open-focused false
 }
 
@@ -153,22 +155,6 @@ window-rule {
 		active-color "#f38ba8"
 		inactive-color "#7d0d2d"
 	}
-}
-
-window-rule {
-	match app-id=r#"^windowkill$"#
-	geometry-corner-radius 0
-	border {
-		off
-	}
-	open-maximized-to-edges true
-}
-
-window-rule {
-	match app-id=r#"^UnrealEditor$"# title=r#"^$"#
-
-	min-width 400
-	min-height 200
 }
 
 window-rule {
