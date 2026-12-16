@@ -4,13 +4,15 @@ yell at me in issues if something no worky\
 also my dots will probably not look exactly like the screenshots but it should probably be decently similar
 
 ## things you need (maybe):
-niri (niri-spicy fork)\
+niri ([urayde fork](https://github.com/urayde/niri))\
 awww (formerly swww)\
 swaync\
-alacritty\
+kitty\
 rofi ( + rofi-emoji )\
 hyprlock\
-waybar
+waybar\
+[waytator](https://github.com/faetalize/waytator)
+
 
 you can use `bash $HOME/.config/niri/scripts/themeswap.sh` to swap themes\
 ill add a rofi menu if i get too lazy to manually invoke the script

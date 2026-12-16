@@ -17,6 +17,7 @@ window-rule {
 window-rule {
 	match app-id=r#"^librewolf$"# title=r#"^LibreWolf$"#
 	match app-id=r#"^discord$"#
+	match app-id=r#"^spotify$"#
 	
 	open-on-workspace "web"
 }
@@ -87,6 +88,7 @@ window-rule {
 	match app-id=r#"^org.fcitx.fcitx5-config-qt$"#
 	match app-id=r#"^org.pulseaudio.pavucontrol$"#
 	match app-id=r#"^com.saivert.pwvucontrol$"#
+	match app-id=r#"^dev.faetalize.waytator$"#
 	match app-id=r#"^org.twosheds.iwgtk$"#
 	match app-id=r#"^org.gnome.Nautilus$"#
 	match app-id=r#"^EpicGamesLauncher$"#
@@ -135,7 +137,7 @@ window-rule {
 
 window-rule {
 	match app-id=r#"^zenity$"# title=r#"^ProtonFixes$"#
-	match app-id=r#"^UnrealEditor$"#
+	match app-id=r#"^UnrealEditor$"# is-floating=true
 	match app-id=r#"^discord$"#
 	match app-id=r#"^cinny$"#
 
