@@ -77,7 +77,7 @@ binds {
 
 	Mod+Shift+R							{ spawn "waytator" "--screenshot" "area"; }
 	Print										{ spawn "waytator" "--screenshot" "screen"; }
-	Mod+Print								{ screenshot-window show-pointer=false; } // no waytator window capture yet
+	Mod+Print								{ spawn ".config/niri/scripts/waytator-window-capture.sh"; } // no waytator window capture yet
 
 	Mod+F10									{ set-dynamic-cast-window; }
 	Mod+F11									{ set-dynamic-cast-monitor; }
