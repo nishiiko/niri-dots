@@ -53,7 +53,7 @@ clipboard {
 }
 
 prefer-no-csd
-screenshot-path "~/Pictures/Screenshots/Screenshot_%Y-%m-%d_%H-%M-%S.png"
+screenshot-path "/tmp/niri-screenshot"
 
 switch-events {
 	lid-close { spawn "hyprlock" "-c" ".config/niri/extras/hyprlock.conf"; }

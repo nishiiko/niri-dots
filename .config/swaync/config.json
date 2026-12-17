@@ -40,12 +40,6 @@
 		"Sound": {
 			"exec": "sh -c '$HOME/.config/swaync/scripts/notification.sh'",
 			"urgency": "Normal"
-		},
-		"sound2": {
-			"exec": "sh -c 'pw-cat -p $HOME/.config/swaync/se_elevator_ding.ogg'",
-			"app-name": "^niri$",
-			"summary": "^Screenshot captured$",
-			"urgency": "Critical"
 		}
 	},
 	"notification-visibility": {
@@ -54,10 +48,11 @@
 			"urgency": "Low",
 			"app-name": "Spotify"
 		},
-		"sound2": {
+		"ignore-window-capture": {
 			"app-name": "^niri$",
 			"summary": "^Screenshot captured$",
-			"override-urgency": "critical"
+			"override-urgency": "low",
+			"state": "ignored"
 		},
 		"niri-scripts": {
 			"app-name": "^niri-script$",
