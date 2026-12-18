@@ -26,7 +26,7 @@ if [[ "$state" = "CONNECTED" || "$state" = "INITIALISED" ]]; then
   update_state
   notify-send "VPN Toggle" "$state" -ae niri-script
 else
-  ivpn connect -p wireguard -f -cc CH
+  ivpn connect -p wireguard -f -filter_invert -cc GB
   for i in {1..100}; do
     if [ "$state" = "CONNECTED" ]; then
       break
