@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+lockdir=$HOME/.vpnScript
 lastline=
 
 while read -r line; do
