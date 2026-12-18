@@ -34,6 +34,7 @@ window-rule {
 }
 
 window-rule {
+	match app-id=r#"^steam_app_0$"# is-focused=true
 	match app-id=r#"^osu!$"# is-focused=true
 
 	allow-tearing true
