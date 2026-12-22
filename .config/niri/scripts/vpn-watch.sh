@@ -1,13 +1,10 @@
 #!/usr/bin/env bash
 
-lockdir=$HOME/.vpnScript
 lastline=
 
 while read -r line; do
-	if echo $line | grep "wgivpn.*UP" || \
-	echo $line | grep "Deleted"; then
-		if [ ! -e $lockdir ]; then
-			pkill -RTMIN+8 waybar
-		fi
+	if echo $line | grep "wgivpn.*UP" || echo $line | grep "Deleted"; then
+		sleep 0.2s
+		pkill -RTMIN+8 waybar
 	fi
 done < <(ip monitor link)
