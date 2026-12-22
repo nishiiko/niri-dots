@@ -20,11 +20,6 @@ blur {
 	noise 0.1
 }
 
-window-rule {
-	exclude is-focused=true
-	opacity 0.95
-}
-
 recent-windows {
 	highlight {
 		corner-radius 16
