@@ -30,7 +30,7 @@ layer-rule {
 
 layer-rule {
 	match namespace="^rofi$"
-	geometry-corner-radius 60
+	geometry-corner-radius 0
 	background-effect {
 		blur true
 		xray false

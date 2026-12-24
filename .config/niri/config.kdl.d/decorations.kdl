@@ -15,9 +15,9 @@ window-rule {
 }
 
 blur {
-	passes 4
+	passes 3
 	offset 4
-	noise 0.1
+	noise 0.02
 }
 
 recent-windows {
