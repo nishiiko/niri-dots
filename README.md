@@ -4,7 +4,7 @@ yell at me in issues if something no worky\
 also my dots will probably not look exactly like the screenshots but it should probably be decently similar
 
 ## things you need (maybe):
-niri ([urayde fork](https://github.com/urayde/niri))\
+niri ([rszyma fork](https://github.com/rszyma/niri/tree/max-render-time+adaptive))\
 awww (formerly swww)\
 swaync\
 kitty\
