@@ -60,6 +60,5 @@ switch-events {
 }
 
 debug {
-	max-render-time "adaptive"
 	honor-xdg-activation-with-invalid-serial
 }

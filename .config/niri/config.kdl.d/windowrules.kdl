@@ -24,14 +24,14 @@ window-rule {
 	open-on-workspace "web"
 }
 
-/-window-rule {
+window-rule {
 	match app-id=r#"^UnrealEditor$"# is-focused=true
 
 	variable-refresh-rate true
 	allow-tearing false
 }
 
-/-window-rule {
+window-rule {
 	match app-id=r#"^org.vinegarhq.Sober$"# is-focused=true
 	match app-id=r#"^steam_app_\d+$"# is-focused=true
 	match app-id=r#"^TETR.IO$"# is-focused=true
@@ -52,6 +52,7 @@ window-rule {
 }
 
 window-rule {
+	match app-id=r#"^org.keepassxc.KeePassXC$"#
 	match app-id=r#"^discord$"#
 	block-out-from "screencast"
 }
